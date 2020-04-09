@@ -1,4 +1,3 @@
-* Home
 
 **Hardware**
  1. Signal Flowchart

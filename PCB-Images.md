@@ -1,0 +1,1 @@
+Here, photographs of the final PCB with attached components is printed. 

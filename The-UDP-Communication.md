@@ -1,3 +1,3 @@
 Sequence diagram of server communication. 
 
-file:///home/henry/Pictures/serverUDP.jpg
+![](https://github.com/TheUltraSoundGuys/RTEP/blob/master/serverUDP.jpg)

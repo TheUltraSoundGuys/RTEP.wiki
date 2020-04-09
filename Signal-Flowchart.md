@@ -1,0 +1,1 @@
+A chart presenting the steps of the hardware interface and outline of each steps significance.

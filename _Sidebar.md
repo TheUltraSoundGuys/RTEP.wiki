@@ -4,7 +4,7 @@
 
 **Hardware**
  1. [Signal Flowchart](https://github.com/TheUltraSoundGuys/RTEP/wiki/Signal-Flowchart)
- 1. Circuit Diagrams
+ 1. [Circuit Diagrams](https://github.com/TheUltraSoundGuys/RTEP/wiki/Circuit-Diagram)
  1. PCB Schematics
  1. PCB Images
  1. Component List

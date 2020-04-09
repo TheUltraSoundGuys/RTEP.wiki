@@ -1,0 +1,1 @@
+A list of components used with Farnell order codes was provided along with the total cost of the hardware. 

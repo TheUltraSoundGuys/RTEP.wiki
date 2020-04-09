@@ -6,4 +6,4 @@ Here, photographs of the final PCB with attached components can be seen.
 
 This is the amplifying circuit - one differential output
 
-https://github.com/TheUltraSoundGuys/RTEP/blob/master/Hardware/1_Single_Channel_BioAmp.jpg
+![](https://github.com/TheUltraSoundGuys/RTEP/blob/master/Hardware/1_Single_Channel_BioAmp.jpg)

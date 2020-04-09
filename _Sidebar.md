@@ -4,10 +4,10 @@
 
 **Hardware**
  1. [Signal Flowchart](https://github.com/TheUltraSoundGuys/RTEP/wiki/Signal-Flowchart)
- 1. [Circuit Diagrams](https://github.com/TheUltraSoundGuys/RTEP/wiki/Circuit-Diagram)
- 1. PCB Schematics
- 1. PCB Images
- 1. Component List
+ 1. [Circuit Diagram](https://github.com/TheUltraSoundGuys/RTEP/wiki/Circuit-Diagram)
+ 1. [PCB Schematic](https://github.com/TheUltraSoundGuys/RTEP/wiki/PCB-Schematic)
+ 1. [PCB Images](https://github.com/TheUltraSoundGuys/RTEP/wiki/PCB-Images)
+ 1. Component List(https://github.com/TheUltraSoundGuys/RTEP/wiki/Component-List)
 
 **Software**
 1.  The game

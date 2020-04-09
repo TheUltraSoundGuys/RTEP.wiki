@@ -11,6 +11,6 @@
 
 **Software**
 1.  The game
-1.  The UDP communication
+1.  [The UDP communication](https://github.com/TheUltraSoundGuys/RTEP/wiki/The-UDP-Communication)
 1.  [The RPi Communication](https://github.com/TheUltraSoundGuys/RTEP/wiki/RPi-Communication)
 1.  The Tests

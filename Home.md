@@ -4,8 +4,10 @@ The group has designed a novel gaming platform where your muscle signals are emp
 
 
 ![](https://github.com/TheUltraSoundGuys/RTEP/blob/master/Images/project.png)
-###  Project [contributors](https://github.com/TheUltraSoundGuys/RTEP/graphs/contributors) 
 Above is a simplified flow diagram of the system.
+
+###  Project [contributors](https://github.com/TheUltraSoundGuys/RTEP/graphs/contributors) 
+
 * Henry Cowan
  
 -Circuit design

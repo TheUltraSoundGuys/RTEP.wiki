@@ -8,3 +8,6 @@ This page presents a image of the PCB schematic of the circuit diagram. The desi
 
 
 ![](https://github.com/TheUltraSoundGuys/RTEP/blob/master/Images/pcbbottom.png)
+
+![](https://github.com/TheUltraSoundGuys/RTEP/blob/master/Images/pcbAmpTop.png)
+![](https://github.com/TheUltraSoundGuys/RTEP/blob/master/Images/pcbAmpBot.png)

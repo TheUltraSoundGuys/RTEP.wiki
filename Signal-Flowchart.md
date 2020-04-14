@@ -14,4 +14,4 @@ A chart presenting the steps of the hardware interface and outline of each steps
 
 8. The Rpi outputs a supply voltage of 3.3V. This was the supply to the ADC (5) and amplifier (3). A reference voltage was also created at Vs/2 using a voltage devider and following buffer amplifier (TL071). This reference was so that the differential EMG signal would be oscillating around Vs/2, rather than 0v - meaning that the negative element of the EMG would be retained rather than clipped.
 
-1. As the differential, offset, filtered, digitised EMG reached the RPi it was further filtered (digital highpass, and mains filter) and time smoothed (0.2s) and transmitted to the android device using UDP. 
+1. As the differential, offset, filtered, digitised EMG reached the RPi it was further filtered (digital highpass, and mains filter) and time smoothed (0.2s) and transmitted to the android device (10) using UDP. 

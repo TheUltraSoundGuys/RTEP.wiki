@@ -1,4 +1,4 @@
-A list of components used with Farnell order codes was provided along with the total cost of the hardware. 
+A list of components used with Farnell order codes was provided along with the total cost of the components. 
 
 **Resistors**
 1. 100R x8,        Order code: 2329431, Price: £0.09/e

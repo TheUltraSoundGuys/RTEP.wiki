@@ -31,3 +31,4 @@ Above is a simplified flow diagram of the system.
 * Finlay Nelson:
   UML & Class diagram
   Wiki
+  EMG Recording

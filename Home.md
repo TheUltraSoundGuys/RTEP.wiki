@@ -8,27 +8,46 @@ Above is a simplified flow diagram of the system.
 
 ###  Project [contributors](https://github.com/TheUltraSoundGuys/RTEP/graphs/contributors) 
 
-* Henry Cowan
+* **Henry Cowan:**
  
--Circuit design
+_-Circuit design_
 
--Schematic draw-up
+_-Schematic draw-up_
 
--PCB design
+_-PCB design_
 
--PCB construction
+_-PCB construction_
 
--Component selection
+_-Component selection_
 
--Hardware documentation
+_-Hardware documentation_
 
--The wiki page
+_-The wiki page_
+
+_-EMG Signal gitlab repo_
 
 -General github maintenance 
-* Zonghan Gan: 
-  Software coding, Rpi end (data pros & udp transmission, Ads1115 continuous driver, GPIO interrupt), Server end Android 
-    Pong game
-* Finlay Nelson:
-  UML & Class diagram
-  Wiki
-  EMG Recording
+
+* **Zonghan Gan**: 
+
+_-Data Processing_
+
+_-UDP transmission_
+
+_-ADC driver_
+
+_-GPIO interrupt system_
+
+_-Android Server_
+
+_-The game!_
+
+* **Finlay Nelson**:
+
+_-Software Documentation_
+
+_-EMG Test Signal Recording_
+
+_-Social Media Presence_
+
+_-Github maintenance_

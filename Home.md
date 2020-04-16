@@ -25,5 +25,9 @@ Above is a simplified flow diagram of the system.
 -The wiki page
 
 -General github maintenance 
-* Zonghan Gan
-* Finlay Nelson
+* Zonghan Gan: 
+  Software coding, Rpi end (data pros & udp transmission, Ads1115 continuous driver, GPIO interrupt), Server end Android 
+    Pong game
+* Finlay Nelson:
+  UML & Class diagram
+  Wiki

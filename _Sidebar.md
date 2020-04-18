@@ -1,7 +1,5 @@
 **[Home](https://github.com/TheUltraSoundGuys/RTEP/wiki)**
 
-**[Contents](https://github.com/TheUltraSoundGuys/RTEP/wiki/Contents)**
-
 **Hardware**
 
  1. [Signal Flowchart](https://github.com/TheUltraSoundGuys/RTEP/wiki/Signal-Flowchart)
@@ -11,6 +9,7 @@
  1. [Component List](https://github.com/TheUltraSoundGuys/RTEP/wiki/Component-List)
 
 **Software**
+1.  [Signal Flowchart](https://github.com/TheUltraSoundGuys/RTEP/wiki/Software-Signal-Flowchart)
 1.  [The Server end (Android)](https://github.com/TheUltraSoundGuys/RTEP/wiki/The-Server-end-(Android))
 1.  [The RPi end](https://github.com/TheUltraSoundGuys/RTEP/wiki/The-Rpi-end)
 

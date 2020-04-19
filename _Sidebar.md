@@ -18,5 +18,6 @@
 *  [The RPi end](https://github.com/TheUltraSoundGuys/RTEP/wiki/The-Rpi-end)
 
 **Classes**
-*  [Class: ads1115](https://github.com/TheUltraSoundGuys/RTEP/wiki/Class:-ads1115)
-*  [Class: GPIOlis](https://github.com/TheUltraSoundGuys/RTEP/wiki/Class:-GPIOlis)
+* RPi-end
+  *  [Class: ads1115](https://github.com/TheUltraSoundGuys/RTEP/wiki/Class:-ads1115)
+  *  [Class: GPIOlis](https://github.com/TheUltraSoundGuys/RTEP/wiki/Class:-GPIOlis)

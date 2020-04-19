@@ -17,3 +17,4 @@
 1.  [The Server end (Android)](https://github.com/TheUltraSoundGuys/RTEP/wiki/The-Server-end-(Android))
 1.  [The RPi end](https://github.com/TheUltraSoundGuys/RTEP/wiki/The-Rpi-end)
 1.  [Class: ads1115](https://github.com/TheUltraSoundGuys/RTEP/wiki/Class:-ads1115)
+1.  [Class: GPIOlis](https://github.com/TheUltraSoundGuys/RTEP/wiki/Class:-GPIOlis)

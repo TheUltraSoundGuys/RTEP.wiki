@@ -20,3 +20,13 @@ The **readsig()** function uses the **wiringPiI2CReadReg16()** function to read 
 ### endads()
 The **endads()** function updates the ADC configuration variable to the end-conversion mode and writes it to the config register itself in order to cease conversion. Failure to update the config register results in an error update to the QDebug object.
 
+**Public**
+- explicit ads1115(uchar, QObject *parent = 0)
+- int fd
+- uchar iicaddr
+- void endads()
+- float readsig()
+
+**Signals**
+- void readyread(float voltage)
+

@@ -15,3 +15,18 @@ This function utilizes the **wiringPiSetup()** and **wiringPiISR()** functions t
 
 ## quit()
 This function executes the endads() function of the ads1115 class to stop conversion, before deleting the instance of the class and exits the thread's event loop.
+
+## Members:
+- Public
+  - GPIOlis(Qobject *parent = 0)
+  - ~GPIOlis()
+  - void interrupt(void)
+  - int count
+  - void quit()
+- Private
+  - ads1115 *ads1
+- Protected
+  - void run()
+- Signals
+  - void ready()
+  - void readready(float voltage)

@@ -1,15 +1,22 @@
+The MainWindow class uses the QGraphics module extensively to produce the GUI in which the Pong game is played, including generating and controlling all items contained therein, and controlling UDP transmission .
+
 ### MainWindow()
+Creates the GUI and objects which populate it. It also binds the QHostAddress and rsPort to allow UDP communication
 
-The QGraphics module is used extensively by the MainWindow class, to generate the game GUI and populate it with objects, as well as refreshing them based on incoming EMG signals.
+### ~MainWindow
+The class destructor
 
-The GUI window height/width is defined as marginally smaller than the screen height/width (inputs to the MainWindow() function). The paddles are QGraphicsRectItem objects of equal sizes (CPU green and Player blue), while the ball is a QGraphicsEllipseItem object, all of which are added to a QGraphicsScene() object with the **additem()** function. Their initial positions within the GUI are defined using the **setPos()** function.
+## refreshScore()
+Called in response to the goal() signal, this increments the iScore variable and updates the lcdNumber (scoreboard) to reflect this new score.
 
-The **goal()** signal is connected to the **refreshScore()** slot.
+### position()
+This function adds the current location of the ball in the X and Y directions to it's motion in each direction to define the new position value, similarly for each of the paddles. The function defines a set of bouncing parameters, such that if the new value returns negative, the motion is reversed. If the location in the y-plane is negative, the goal() signal is emitted, updating the score to add a point to the Player. If the ball makes contact with a paddle, in the same was as when the ball reached a boundary, the direction of motion is reversed.
+
+### CpuP1Motion()
+This function defines the motion of the CPU paddle and is based on the position and motion of the ball.
 
 ### receive()
-While the instance of QUdpSocket has pending datagrams, 
-
-
+rsverSocket uses the readDatagram() function to read and convert UDP char as float, passing outval as a parameter. The difference between outval[0] and outval[1] is used to determine the change in position of paddle2 (Player paddle). The value of rfshcount increments each iteration until the value is greater than 5 samples, at which point the function emits the rfsh() signal and resets rfshcount.
 
 
 ## MainWindow Members

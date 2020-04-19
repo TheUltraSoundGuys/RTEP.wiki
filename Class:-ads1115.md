@@ -1,8 +1,7 @@
 ## Class: ads1115
 The principle class in driving the ads1115. This class makes use of the wiringPi library to form I2C connections, as well as the macros defined in the header file to configure the ADC devices.
 
-### qDebug()
-*The qDebug() function is used to obtain a QDebug object to use for writing debugging information. Should an error occur, the QDebug object takes a value to inform of the problem. This is employed throughout the use of the wiringPi library to ensure successful communication.*
+
 
 
 ### load_config(int config)
@@ -28,5 +27,7 @@ The **endads()** function updates the ADC configuration variable to the end-conv
 - float readsig()
 
 **Signals**
+
 - void readyread(float voltage)
 
+signal to be emitted when data read (when readsig() executed )

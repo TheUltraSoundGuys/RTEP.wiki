@@ -1,0 +1,17 @@
+## Class: GPIOlis
+This is the principle class controlling the threading and interrupt functions of the ads1115 driver. It works on an instance of the ads1115 to perform these functions.
+
+### interrupt2()
+This function uses an instance of the mutex class, which is a synchronization primitive that can be used to protect shared data from being simultaneously accessed by multiple threads. The calling thread owns the mutex from the time that it successfully calls **lock() until it calls **unlock()**. While the thread owns the mutex, the gpipinterrupt variable is set to 1.
+
+### GPIOlis()
+Initializes a counter variable, and creates an instance of the ads1115 class
+
+## interrupt()
+This function increments the counter variable in order to track the number of conversions. The value of gpipinterrupt is reset to 0, the ads1115::readsig() function executed to generate a voltage result conversion before relaying through the readyread() signal.
+
+## run()
+This function utilizes the **wiringPiSetup()** and **wiringPiISR()** functions to establish an I2C connection with the ads1115 device. The flag variable is set to 0 in the case of an unstable connection. If the value of flag remains 1, and the value of gpipinterrupt are both 1, the **interrupt()** function is utilized before waiting for the next interrupt.
+
+## quit()
+This function executes the endads() function of the ads1115 class to stop conversion, before deleting the instance of the class and exits the thread's event loop.

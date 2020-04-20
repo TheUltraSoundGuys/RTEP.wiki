@@ -46,4 +46,4 @@ Had the hardware components been completed, these signals would be sent through 
 1. _EMG Test Signal Recording_
 1. _Social Media Presence_
 1. _Github Maintenance_
-1. __Wiki Page (Software)__
+1. _Wiki Page (Software)_

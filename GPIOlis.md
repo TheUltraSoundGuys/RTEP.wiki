@@ -4,7 +4,7 @@ This is the principle class controlling the threading and interrupt functions of
 ![](https://github.com/TheUltraSoundGuys/RTEP/blob/master/Images/class_g_p_i_olis__coll__graph.png)
 
 ### interrupt2()
-This function uses an instance of the mutex class, which is a synchronization primitive that can be used to protect shared data from being simultaneously accessed by multiple threads. The calling thread owns the mutex from the time that it successfully calls **lock() until it calls **unlock()**. While the thread owns the mutex, the gpipinterrupt variable is set to 1.
+This function uses an instance of the mutex class, which is a synchronization primitive that can be used to protect shared data from being simultaneously accessed by multiple threads. The calling thread owns the mutex from the time that it successfully calls **lock() until it calls **unlock()**. While the thread owns the mutex, the gpipinterrupt variable as a flag is set to 1, which will trigger reading from ads.
 
 ### GPIOlis()
 Initializes a counter variable, and creates an instance of the ads1115 class

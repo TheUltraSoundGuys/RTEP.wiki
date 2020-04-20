@@ -1,7 +1,7 @@
 ## Class: ads1115
 The principle class in driving the ads1115. This class makes use of the wiringPi library to form I2C connections, as well as the macros defined in the header file to configure the ADC devices.
 
-
+![](https://github.com/TheUltraSoundGuys/RTEP/blob/master/Images/classads1115__coll__graph.png)
 
 
 ### load_config(int config)

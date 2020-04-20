@@ -26,7 +26,7 @@ This function executes the endads() function of the ads1115 class to stop conver
   - int count
   - void quit()
 - Private
-  - ads1115 *ads1
+  - ads1115 *ads1 (*ads2, *ads3, *ads4 if required, up to 4 maximum for ads1115 )
 - Protected
   - void run()
 - Signals

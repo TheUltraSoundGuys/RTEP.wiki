@@ -22,27 +22,28 @@ Had the hardware components been completed, these signals would be sent through 
 ## Contribution
 * **Henry Cowan:**
  
-1. _Circuit design_
-1. _Schematic draw-up_
-1. _PCB design and construction_
-1. _Component selection_
-1. _Hardware documentation_
-1. _The wiki page_
-1. _EMG Signal gitlab repo_
-1. _General github maintenance_
+1. _Circuit Design_
+1. _Schematic Draw-up_
+1. _PCB Design and Construction_
+1. _Component Selection_
+1. _Hardware Documentation_
+1. _Wiki Page (Hardware)_
+1. _EMG Signal Gitlab Repo_
+1. _General Github maintenance_
 
 * **Zonghan Gan**: 
 
 1. _Data Processing_
-1. _UDP transmission_
-1. _ADC driver_
-1. _GPIO interrupt system_
+1. _UDP Transmission_
+1. _ADC Driver_
+1. _GPIO Interrupt System_
 1. _Android Server_
-1. _The game!_
+1. _The Game_
 
 * **Finlay Nelson**:
 
 1. _Software Documentation_
 1. _EMG Test Signal Recording_
 1. _Social Media Presence_
-1. _Github maintenance_
+1. _Github Maintenance_
+1. __Wiki Page (Software)__

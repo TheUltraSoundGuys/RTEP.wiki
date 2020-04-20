@@ -15,12 +15,13 @@
 **Software**
 *  [Software Signal Flowchart](https://github.com/TheUltraSoundGuys/RTEP/wiki/Software-Signal-Flowchart)
 *  [The Server end (Android)](https://github.com/TheUltraSoundGuys/RTEP/wiki/The-Server-end-(Android))
-*  [The RPi end](https://github.com/TheUltraSoundGuys/RTEP/wiki/The-Rpi-end)
+    * Class Descriptions:
+        1.  [MainWindow](https://github.com/TheUltraSoundGuys/RTEP/wiki/Class:-MainWindow)
+*  [The RPi end](https://github.com/TheUltraSoundGuys/RTEP/wiki/The-Rpi-end) 
+    * Class Descriptions:
+        1. [ADS1115](https://github.com/TheUltraSoundGuys/RTEP/wiki/Class:-ads1115)
+        1. [GPIOlis](https://github.com/TheUltraSoundGuys/RTEP/wiki/GPIOlis)
+        1. [Window](https://github.com/TheUltraSoundGuys/RTEP/wiki/Class:-window)
 
-**Classes**
-* RPi-end
-  *  [ads1115](https://github.com/TheUltraSoundGuys/RTEP/wiki/Class:-ads1115)
-  *  [GPIOlis](https://github.com/TheUltraSoundGuys/RTEP/wiki/GPIOlis)
-  *  [Window](https://github.com/TheUltraSoundGuys/RTEP/wiki/Class:-window)
-* Server-end
-  *  [MainWindow](https://github.com/TheUltraSoundGuys/RTEP/wiki/Class:-MainWindow)
+
+

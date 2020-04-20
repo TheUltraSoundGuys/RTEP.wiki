@@ -1,6 +1,8 @@
 ## Class window
 This class is primarily responsible with the generation and updating of the game's GUI window. It generates the paddles, ball, scoreboard, etc. and updates these objects based on the incoming EMG data.
 
+![](https://github.com/TheUltraSoundGuys/RTEP/blob/master/Images/class_window__coll__graph.png)
+
 ### Window(QWidget *parent)
 This function instantiates the GUI objects and data variables:
 - Buffers for the time and EMG data (raw, filtered, and power-time-smoothed)

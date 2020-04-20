@@ -1,4 +1,6 @@
-The MainWindow class uses the QGraphics module extensively to produce the GUI in which the Pong game is played, including generating and controlling all items contained therein, and controlling UDP transmission .
+The MainWindow class uses the QGraphics module extensively to produce the GUI in which the Pong game is played, including generating and controlling all items contained therein, and controlling UDP transmission.
+
+![](https://github.com/TheUltraSoundGuys/RTEP/blob/master/Images/class_main_window__coll__graph.png)
 
 ### MainWindow()
 Creates the GUI and objects which populate it. It also binds the QHostAddress and rsPort to allow UDP communication

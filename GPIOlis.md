@@ -13,7 +13,7 @@ This is the principle class controlling the threading and interrupt functions of
 Initializes a counter variable, and creates an instance of the ads1115 class
 
 ## interrupt()
-This function increments the counter variable in order to track the number of conversions. The value of gpipinterrupt is reset to 0, the ads1115::readsig() function executed to generate a voltage result conversion before relaying through the readyread() signal.
+This function increments the counter variable in order to track the number of conversions. The value of gpipinterrupt is reset to 0, the ads1115::readsig() function executed to read a new a voltage result conversion and then to emit through the readyread() signal.
 
 ## run()
 This function utilizes the **wiringPiSetup()** and **wiringPiISR()** functions to establish an I2C connection with the ads1115 device. The flag variable is set to 0 in the case of an unstable connection. If the value of flag remains 1, and the value of gpipinterrupt are both 1, the **interrupt()** function is utilized before waiting for the next interrupt.

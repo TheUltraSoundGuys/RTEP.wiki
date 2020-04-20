@@ -18,32 +18,29 @@ In light of the recent Covid-19 outbreak, the hardware components of this projec
 Had the hardware components been completed, these signals would be sent through a two stage amplifier, the first a differential stage and the second a gain stage. The output from the amplifier is sent to an ADC (ADS1115) and passed to a Raspberry Pi via the I2C bus protocol for post-processing and game connection. Using the sample EMG data, the amplification stage was subverted, applying directly to the ADC component.
   
 ###  Project [contributors](https://github.com/TheUltraSoundGuys/RTEP/graphs/contributors) 
+## Primary Contributions
 
-## Contribution
-* **Henry Cowan:**
- 
-1. _Circuit Design_
-1. _Schematic Draw-up_
-1. _PCB Design and Construction_
-1. _Component Selection_
-1. _Hardware Documentation_
-1. _Wiki Page (Hardware)_
-1. _EMG Signal Gitlab Repo_
-1. _General Github maintenance_
+- Henry Cowan
+  - Circuit Design
+  - PCB Design & Construction
+  - Component Selection
+  - Hardware Documentation
+  - Wiki Page (Hardware)
+  - EMG Signal Gitlab Repo
+  - General Github Maintenance
+  - 'TheUltraSoundGuys' commits and contributions
 
-* **Zonghan Gan**: 
+- Zonghan Gan
+  - Data Processing
+  - UDP Transmission
+  - ADC driver
+  - GPIO Interrupt System
+  - Android Server
+  - The Game
 
-1. _Data Processing_
-1. _UDP Transmission_
-1. _ADC Driver_
-1. _GPIO Interrupt System_
-1. _Android Server_
-1. _The Game_
-
-* **Finlay Nelson**:
-
-1. _Software Documentation_
-1. _EMG Test Signal Recording_
-1. _Social Media Presence_
-1. _Github Maintenance_
-1. _Wiki Page (Software)_
+- Finlay Nelson
+  - Software Documentation
+  - EMG Test Signal Recording
+  - Social Media Presence
+  - Github Maintenance
+  - Wiki Page (Software)
